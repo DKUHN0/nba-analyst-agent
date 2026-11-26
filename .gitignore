@@ -1,0 +1,14 @@
+# Secrets - never upload these
+.env
+*.key
+
+# Python clutter
+__pycache__/
+venv/
+.venv/
+
+# Database and raw data files
+*.db
+*.sqlite
+data/raw/
+*.duckdb

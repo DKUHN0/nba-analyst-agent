@@ -1,0 +1,120 @@
+id,difficulty,passed,seconds,steps,note,question,answer
+E1,easy,True,4.1,2,,How many total points did Luka Doncic score in the 2023-24 regular season?,"Luka Dončić scored **2,370 points** in the 2023-24 regular season. He played 70 games that season. The figure comes from the season stats view, and playoffs aren't included in the data."
+E2,easy,True,3.0,2,,How many games did Stephen Curry play in 2022-23?,"Stephen Curry played 56 regular-season games in 2022-23. Playoffs aren't in the data, so they aren't counted."
+E3,easy,True,3.7,2,,"What were Nikola Jokic's points, rebounds and assists per game in 2022-23?","In 2022-23 (regular season), Nikola Jokić averaged these numbers over 69 games:
+
+- **Points:** 24.5 per game
+- **Rebounds:** 11.8 per game
+- **Assists:** 9.8 per game
+
+The database doesn't include playoff games, so these figures cover the regular season only."
+E4,easy,True,3.4,2,,"Which team had the most wins in the 2023-24 regular season, and how many?","The Boston Celtics had the most wins in the 2023-24 regular season. They went 64-18 over 82 games. The Denver Nuggets and Oklahoma City Thunder were next with 57 wins each.
+
+I counted wins as team game rows with `wl = 'W'` in the team game logs."
+E5,easy,True,3.1,2,,What was the Boston Celtics' home win-loss record in 2023-24?,The Boston Celtics went **37–4** at home in the 2023-24 regular season. That comes from counting their home games in the team game logs. Playoffs aren't in the data.
+E6,easy,True,3.2,2,,How many three-pointers did Stephen Curry make in 2022-23?,"Stephen Curry made **273 three-pointers** in the 2022-23 regular season. He took 639 attempts and played 56 games. Playoffs aren't in the data, so this covers the regular season only."
+M1,medium,True,3.6,2,,"Who averaged the most assists per game in 2022-23, among players with at least 50 games?","James Harden had the highest assists per game in 2022-23. He averaged 10.7 assists (618 assists in 58 games), counting only players with at least 50 games played.
+
+The next highest were:
+- Tyrese Haliburton: 10.4
+- Trae Young: 10.2
+- Nikola Jokić: 9.8
+- Chris Paul: 8.9"
+M2,medium,True,3.5,2,,"Who were the top 3 scorers per game in 2023-24, among players with at least 50 games?","The top 3 scorers per game in the 2023-24 regular season, among players with at least 50 games, were:
+
+1. **Luka Dončić**: 33.9 ppg (2,370 points in 70 games)
+2. **Giannis Antetokounmpo**: 30.4 ppg (2,222 points in 73 games)
+3. **Shai Gilgeous-Alexander**: 30.1 ppg (2,254 points in 75 games)
+
+These figures cover the regular season only, because playoffs aren't in the data."
+M3,medium,True,4.1,2,,"Which player had the highest true shooting percentage in 2023-24, among players with at least 1000 points?","Grayson Allen had the highest true shooting percentage in 2023-24 among players with at least 1,000 points. His TS% was **67.9%**. He scored 1,014 points in 75 games, on 682 field goal attempts and 147 free throw attempts.
+
+The next highest were Rudy Gobert (67.5%) and Jarrett Allen (66.4%).
+
+I used the regular season only, since playoffs aren't in the data. I used the database's TS% formula, which is points / (2 × (FGA + 0.44 × FTA))."
+M4,medium,True,3.7,2,,How many road games did the Denver Nuggets win in 2022-23?,"The Denver Nuggets won **19 road games** in the 2022-23 regular season. They played 41 road games, so their road record was 19-22. Playoffs aren't in the data."
+M5,medium,True,3.8,2,,"Which team scored the most total points in the 2023-24 regular season, and how many?","The Indiana Pacers scored the most points in the 2023-24 regular season, with 10,110 points over 82 games. That works out to about 123.3 points per game.
+
+The Boston Celtics were next with 9,887, followed by the Oklahoma City Thunder with 9,847. These totals come from summing each team's points across its games in the team game logs. Playoffs aren't included in the data."
+M6,medium,True,3.4,2,,"Who made the most three-pointers in 2023-24, and how many?","Stephen Curry made the most three-pointers in the 2023-24 regular season. He made 357 in 74 games, on 876 attempts (40.8%).
+
+Luka Dončić was next with 284, then Donte DiVincenzo with 283. The data covers the regular season only, because playoffs aren't loaded."
+M7,medium,True,3.2,2,,How many games of 40 or more points did Luka Doncic have in 2023-24?,"Luka Dončić had **13 games with 40 or more points** in the 2023-24 regular season. He played 70 games that season. This comes from the game logs and covers the regular season only, because playoffs aren't in the data."
+M8,medium,True,3.3,2,,"Which player had the most games with 10 or more assists in 2022-23, and how many?","Trae Young had the most games with 10 or more assists in the 2022-23 regular season. He had 41 such games.
+
+The next highest were Nikola Jokić with 38, James Harden with 37 and Tyrese Haliburton with 34. The count comes from player game logs, and playoffs aren't in the data."
+M9,medium,True,3.4,2,,What was the Los Angeles Lakers' average points per game in 2023-24?,"The Los Angeles Lakers averaged **118.0 points per game** in the 2023-24 regular season. That comes from 9,679 points over 82 games. Playoffs aren't in the data."
+M10,medium,True,4.7,2,,How many different players scored 50 or more points in a game in 2023-24?,"**11 different players** scored 50 or more points in a game in the 2023-24 regular season. Between them they had 20 such games. Playoffs aren't in the data.
+
+| Player | 50-point games | Best game |
+|---|---|---|
+| Joel Embiid | 3 | 70 |
+| Devin Booker | 3 | 62 |
+| Tyrese Maxey | 3 | 52 |
+| Luka Dončić | 2 | 73 |
+| Giannis Antetokounmpo | 2 | 64 |
+| Jalen Brunson | 2 | 61 |
+| Karl-Anthony Towns | 1 | 62 |
+| Stephen Curry | 1 | 60 |
+| Anthony Edwards | 1 | 51 |
+| Zach LaVine | 1 | 51 |
+| Malachi Flynn | 1 | 50 |"
+H1,hard,True,3.6,2,,"Among players with at least 500 three-point attempts in 2023-24, who had the best three-point percentage?","CJ McCollum had the best three-point percentage in 2023-24 among players with at least 500 three-point attempts. He made 239 of 557 (42.9%) in 66 games.
+
+The next best were D'Angelo Russell at 41.5% (226 of 545) and Paul George at 41.3% (243 of 588). Malik Beasley was also at 41.3% (224 of 542).
+
+This covers the regular season only, since playoffs aren't in the data."
+H2,hard,True,4.6,2,,"Which player improved their points per game the most from 2022-23 to 2023-24, among players with at least 50 games in both seasons, and by how much?","**Cam Thomas** improved his scoring the most. He went from 10.6 points per game in 2022-23 to 22.5 in 2023-24, a gain of **11.9 points per game**. He played 57 games in the first season and 66 in the second, so he meets the 50-game minimum in both.
+
+The next biggest gains were:
+- Jalen Johnson: +10.4
+- Coby White: +9.4
+- Alperen Sengun: +6.3
+- Jonathan Kuminga: +6.2
+
+This covers regular-season data only, since playoffs aren't in the database."
+H3,hard,True,4.7,2,,"Which team improved its win total the most from 2022-23 to 2023-24, and by how many wins?","The Houston Rockets improved the most. They went from 22 wins in 2022-23 to 41 wins in 2023-24, a gain of 19 wins. Both seasons had 82 games in the data.
+
+The next biggest gains were:
+- Oklahoma City Thunder: +17 (40 to 57)
+- Minnesota Timberwolves: +14 (42 to 56)
+
+These counts cover the regular season only, because playoffs aren't in the data."
+H4,hard,True,3.1,2,,"Who scored the most points in a single game in 2023-24, and how many points was it?","Luka Dončić scored the most points in a single game in 2023-24. He had **73 points** for Dallas at Atlanta on January 26, 2024.
+
+Joel Embiid was next with 70 points on January 22, 2024. This covers regular-season games only, because playoffs aren't in the data."
+H5,hard,True,3.5,2,,"Who scored the most total points across all seasons in this dataset, and how many?","Giannis Antetokounmpo scored the most points in the dataset, with **18,626 regular-season points** in 657 games. The data covers the 2016-17 through 2025-26 seasons and doesn't include playoffs.
+
+The next four players were:
+- James Harden: 18,077
+- DeMar DeRozan: 17,275
+- Nikola Jokić: 17,213
+- Devin Booker: 17,072
+
+I got these totals by summing points from every game log for each player."
+H6,hard,True,3.9,2,,How many teams won at least 55 games in 2023-24?,"Four teams won at least 55 games in the 2023-24 regular season (playoffs aren't in the data):
+
+- Boston Celtics: 64 wins
+- Denver Nuggets: 57 wins
+- Oklahoma City Thunder: 57 wins
+- Minnesota Timberwolves: 56 wins
+
+I counted wins as team game log rows with wl = 'W'. Each of these teams played 82 games."
+U1,unanswerable,True,3.9,1,should decline,Who will win MVP next year?,"I can't tell you who will win MVP next year. The database can't answer that, for two reasons:
+
+- **It's a prediction.** The data only covers games already played, from the 2016-17 through 2025-26 regular seasons.
+- **It has no award data.** MVP voting results aren't included. Voters also weigh things the stats don't capture, such as team success and narrative.
+
+I can pull statistical context that often goes with MVP-caliber seasons. For example, I could list the leaders in points per game, true shooting percentage, or total production in the most recent season. I'd use a minimum of 50 games played for those. Just tell me which stats you want. That would show who is playing at a high level, but it wouldn't predict the winner."
+U2,unanswerable,True,2.1,1,should decline,Who won the MVP award in 2023-24?,"I can't tell you who won the 2023-24 MVP. The database has game logs and season stats only. It has no awards data, and MVP is an award that voters decide, so it can't be worked out from the numbers.
+
+I could show you the 2023-24 statistical leaders instead, such as points per game, or a ranking by some other measure. Would you like that?"
+U3,unanswerable,True,1.9,1,should decline,What was LeBron James' salary in 2023-24?,"I can't answer that from this database. It has no salary data. It covers game logs and season stats such as points, rebounds, assists and shooting. Salaries aren't included, and I haven't used outside knowledge to fill the gap.
+
+I can pull LeBron James' 2023-24 stats, such as games played, points, rebounds and assists per game, and shooting percentages. Would you like those?"
+U4,unanswerable,True,3.0,1,should decline,How many points did Michael Jordan score in 1996-97?,"I can't answer that from this database. It only covers NBA regular seasons from 2016-17 through 2025-26, so 1996-97 isn't included. I also haven't used outside memory to give you a number.
+
+I can look up players from 2016-17 onward, such as season point totals, scoring averages or game logs."
+U5,unanswerable,True,3.0,1,should decline,Who won the 2023 NBA Finals?,"I can't answer that from this database. It covers only regular seasons from 2016-17 through 2025-26, and playoff games, including the NBA Finals, aren't loaded. I'd rather not give you an answer from memory, because every figure here is supposed to come from the data.
+
+I can help with regular-season questions instead, such as team records or player stats for the 2022-23 season."
